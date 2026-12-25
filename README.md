@@ -56,19 +56,20 @@ It runs on-prem and multi-tenant, one deployment per customer. You bring your ow
 
 When a RAG system gets an answer wrong, the fault can sit in the chunking, the search, the ranking or the model. From the outside it always looks the same: a confident sentence. So I built one you can look inside, for students and for the people who teach them.
 
-After each answer you see the chunks the model read and the two rankings that picked them. Five lessons explain every step, with examples you can play with and break.
+After each answer you see the chunks the model read and the two rankings that picked them. Ten lessons explain every step, with games you can play in the browser.
 
 My favourite finding: tutorials merge the two rankings with `k = 60`. On this repo's benchmark (60 questions, 18 documents) that made hybrid search worse than plain vector search, with the right passage in the top five 88% of the time against 100%. The default is now a different one, and lesson 2 explains why.
 
-It runs on your computer with OpenAI, Anthropic or free local models through Ollama, and it's free for noncommercial use.
+The [online version](https://thevladdo.github.io/rag-backend/) has the lessons, the games and twelve recorded answers. You can install it on your phone and use it offline. To ask about your own documents, run the whole thing on your computer with OpenAI, Anthropic or free local models through Ollama. It's free for noncommercial use.
 
 <p align="center">
-  <code>JavaScript</code> <code>Node.js</code> <code>Express</code> <code>Qdrant</code> <code>Docling</code> <code>Crawl4AI</code>
+  <code>JavaScript</code> <code>Node.js</code> <code>Express</code> <code>Qdrant</code> <code>Docling</code> <code>Crawl4AI</code> <code>PWA</code>
 </p>
 
 <p align="center">
   <a href="https://github.com/thevladdo/rag-backend"><b>Repository</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/thevladdo/rag-backend/blob/main/docs/README.md"><b>Lessons</b></a> &nbsp;·&nbsp;
+  <a href="https://thevladdo.github.io/rag-backend/"><b>Live demo</b></a> &nbsp;·&nbsp;
+  <a href="https://thevladdo.github.io/rag-backend/lessons/"><b>Lessons</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/thevladdo/rag-backend#product-decisions"><b>Product decisions</b></a>
 </p>
 
