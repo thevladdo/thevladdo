@@ -44,9 +44,29 @@ Built with React 18 + TypeScript, FastAPI, Qdrant, Redis. Provider-agnostic by d
 
 ---
 
-## Other things I've built
+## rag-backend
 
-[**rag-backend**](https://github.com/thevladdo/rag-backend) is a custom RAG pipeline on Pinecone and OpenAI, from before I got opinionated about vector stores.
+<p align="center">
+  <a href="https://github.com/thevladdo/rag-backend"><img src="https://raw.githubusercontent.com/thevladdo/rag-backend/main/docs/images/banner.svg" width="100%" alt="rag-backend. Ask your documents, and see how the answer was made."></a>
+</p>
+
+When a RAG system gets an answer wrong, the fault can sit in the chunking, the search, the ranking or the model. From the outside it always looks the same: a confident sentence. So I built one you can look inside, for students and for the people who teach them.
+
+After each answer you see the chunks the model read and the two rankings that picked them. Five lessons explain every step, with examples you can play with and break.
+
+My favourite finding: tutorials merge the two rankings with `k = 60`. On this repo's benchmark (60 questions, 18 documents) that made hybrid search worse than plain vector search, with the right passage in the top five 88% of the time against 100%. The default is now a different one, and lesson 2 explains why.
+
+Built with plain JavaScript on Node.js, Express, Qdrant, Docling and Crawl4AI. Runs on your computer with OpenAI, Anthropic or free local models through Ollama. Free for noncommercial use.
+
+<p align="center">
+  <a href="https://github.com/thevladdo/rag-backend"><b>Repository</b></a> ·
+  <a href="https://github.com/thevladdo/rag-backend/blob/main/docs/README.md"><b>Lessons</b></a> ·
+  <a href="https://github.com/thevladdo/rag-backend#product-decisions"><b>Product decisions</b></a>
+</p>
+
+---
+
+## Other things I've built
 
 [**AR Industrial Maintenance**](https://github.com/thevladdo/AR_Industrial_Maintenance) puts maintenance instructions in augmented reality, because reading a PDF manual with your hands inside a machine doesn't work.
 
@@ -74,7 +94,7 @@ Built with React 18 + TypeScript, FastAPI, Qdrant, Redis. Provider-agnostic by d
 
 <br>
 
-I lead a tech team at [Kapusons](https://www.kapusons.it), taking GenAI from proof of concept to production for enterprise clients: insurance, corporate portals, document extraction. I teach AI at university on the side.
+I lead a Product Engineer at [Callimacus](https://www.callimacus.ai), taking GenAI from proof of concept to production for enterprise. I teach AI at university on the side.
 
 I care about accessibility more than most engineers do. And I think the interesting problems in AI right now sit on the boring side of the stack: what it costs, and how you prove it worked.
 
