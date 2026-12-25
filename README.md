@@ -83,7 +83,7 @@ The [online version](https://thevladdo.github.io/rag-backend/) has the lessons, 
 
 Tutor and the other average-speed cameras on Italian motorways time you between two gantries and divide the distance by the time. Your speedometer doesn't show that number. Portal does, on iPhone and CarPlay.
 
-It recognises 247 sections, and starts and closes each one by itself at the gantries. In a tunnel, where GPS drops out, it shows an estimate, then replaces it with the real average once the signal is back. You can also calibrate it to read like your dashboard, since car speedometers run a little high.
+It recognises 234 sections, and starts and closes each one by itself at the gantries. In a tunnel, where GPS drops out, it shows an estimate, then replaces it with the real average once the signal is back. You can also calibrate it to read like your dashboard, since car speedometers run a little high.
 
 There's no account, no server and no analytics. Your drives stay on your iPhone.
 
