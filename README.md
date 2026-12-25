@@ -1,7 +1,7 @@
 <h1 align="center">Vlad Dogariu</h1>
 
 <p align="center">
-  <b>GenAI Solution Architect &amp; Front-End Engineer</b><br>
+  <b>GenAI Solution Architect &amp; Product Engineer</b><br>
   I build AI systems that survive contact with production.
 </p>
 
@@ -94,7 +94,7 @@ Built with plain JavaScript on Node.js, Express, Qdrant, Docling and Crawl4AI. R
 
 <br>
 
-I lead a Product Engineer at [Callimacus](https://www.callimacus.ai), taking GenAI from proof of concept to production for enterprise. I teach AI at university on the side.
+I am a Product Engineer at [Callimacus](https://www.callimacus.ai), taking GenAI from proof of concept to production for enterprise. I teach AI at university on the side.
 
 I care about accessibility more than most engineers do. And I think the interesting problems in AI right now sit on the boring side of the stack: what it costs, and how you prove it worked.
 
