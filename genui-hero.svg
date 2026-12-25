@@ -31,7 +31,7 @@
     }
   </style>
 
-  <rect x="0" y="0" width="1200" height="430" rx="18" fill="#0a0a0c" stroke="#ffffff14"/>
+  <rect x="0" y="0" width="1200" height="430" rx="30" fill="#0a0a0c" stroke="#ffffff14"/>
 
   <!-- zone declaration -->
   <g class="in" style="animation-delay:.1s">
