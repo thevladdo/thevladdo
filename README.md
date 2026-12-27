@@ -101,6 +101,7 @@ There's no account, no server and no analytics. Your drives stay on your iPhone.
 
 ## Other things I've built
 
+- [**Cinematic**](https://github.com/thevladdo/cinematic-launcher) is an Android launcher for tablets that mostly play films and series. Your streaming apps sit in a row of large cards, above a chart of how long you used each one this month.
 - [**AR Industrial Maintenance**](https://github.com/thevladdo/AR_Industrial_Maintenance) puts maintenance instructions in augmented reality, because reading a PDF manual with your hands inside a machine doesn't work. A master's project with Loccioni Group.
 - [**Dev Portfolio**](https://thevladdo.github.io) is my corner of the web.
 
